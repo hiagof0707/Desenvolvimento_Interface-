@@ -1,6 +1,6 @@
-const nome = "joão";
-const email = "joão@email.com";
-let idade = 17;
+const nome = "Hiago Figueiredo";
+const email = "Hiagol0707@gmail.com";
+let idade = 19;
 let usuarioAtivo = false;
 
 console.log("DADOS DO USUÁRIO");
