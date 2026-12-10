@@ -120,6 +120,3 @@ Abra um dos arquivos `.html` diretamente no navegador ou utilize a extensão **L
 
 > Os projetos que usam Bootstrap ou Vue podem carregar bibliotecas por CDN, exigindo conexão com a internet.
 
-## Licença
-
-Este repositório está distribuído sob a licença [Creative Commons Zero v1.0 Universal](LICENSE).
