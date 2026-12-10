@@ -2,206 +2,124 @@
 
 Repositório de atividades práticas da disciplina **Desenvolvimento de Interface** do curso de Análise e Desenvolvimento de Sistemas (ADS).
 
-Os materiais reúnem exercícios de HTML, CSS, JavaScript, frameworks front-end, calculadoras, formulários, responsividade e portfólios pessoais. O projeto foi desenvolvido por **Hiago Figueiredo** como registro das aulas e laboratórios realizados.
+Este repositório reúne exercícios de HTML, CSS, JavaScript, frameworks front-end, calculadoras, formulários, responsividade e portfólios.
 
-## Conteúdo do repositório
+**Autor:** [Hiago Figueiredo](https://github.com/hiagof0707)
 
-- Estruturação de páginas com HTML5.
-- Estilização com CSS3 e Bootstrap.
-- Interatividade com JavaScript puro e Vue.js.
-- Manipulação de elementos e eventos no navegador.
-- Variáveis, tipos de dados e operadores JavaScript.
-- Validação de entradas e cálculos de média.
-- Exercícios organizados por aula e laboratório.
-- Portfólios com filtros, cards e layouts responsivos.
-- Materiais didáticos e exercícios em PDF/Markdown.
+## Acesso rápido
 
-## Estrutura completa de pastas e arquivos
+- 🌐 [Página inicial do projeto](https://hiagof0707.github.io/Desenvolvimento_Interface-/)
+- 📚 [Código-fonte no GitHub](https://github.com/hiagof0707/Desenvolvimento_Interface-)
+- 📄 [Arquivo de portfólio na raiz](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/Portfolio_TI_HTML_CSS_JS%20(1)%20(1).html)
 
-```text
-Desenvolvimento_Interface-/
-├── FameworkCSS/
-│   ├── Material_Estudante_Unidade_6_CEUB.md
-│   ├── Media.png
-│   ├── Unidade_6_Calculadora_de_Media_Laboratorio.pdf
-│   ├── index.html
-│   └── readme.md
-├── JavaScript/
-│   ├── ...
-│   ├── Atividades_desenvolvimento/
-│   │   ├── ...
-│   │   └── ATVD console logica
-│   ├── Lista_Exercicios_Console_JavaScript_Aula01_CEUB.pdf
-│   ├── Material_Estudante_JavaScript_Aula01_CEUB (1).md
-│   └── Material_Estudante_JavaScript_Aula01_CEUB.pdf
-├── portifolio/
-│   ├── Portfolio_TI_Bootstrap_Vue.html
-│   ├── Portfolio_TI_HTML_CSS_JS (1).html
-│   ├── Unidade_7_JavaScript_CEUB_PrincipaisBibliotecas.pdf
-│   ├── Unidade_7_Material_Estudante_Portfolio_TI_CEUB.pdf
-│   └── readme.md
-├── projetosweb/
-│   ├── Aula01-JavaScript/
-│   │   ├── ...
-│   │   ├── Lab01-Aula01/
-│   │   │   ├── ...
-│   │   │   └── script .js
-│   │   ├── Lab02-Aula01/
-│   │   │   ├── ...
-│   │   │   ├── Calculadora javaScript.png
-│   │   │   ├── index .html
-│   │   │   ├── script .js
-│   │   │   └── style .css
-│   │   ├── Lab03-Aula01/
-│   │   │   ├── ...
-│   │   │   ├── Calculadora de Media.png
-│   │   │   ├── index .html
-│   │   │   ├── script .js
-│   │   │   └── style .css
-│   │   └── Script/
-│   │       ├── ...
-│   │       ├── index.html
-│   │       └── script.js
-│   ├── Aula02-JavaScript/
-│   │   ├── ...
-│   │   ├── Lab01-aula02/
-│   │   │   ├── ...
-│   │   │   ├── Verificação de Idade.png
-│   │   │   ├── index.html
-│   │   │   └── script.js
-│   │   └── Lab02-aula02/
-│   │       ├── ...
-│   │       ├── Calculadora de Media.png
-│   │       ├── index .html
-│   │       └── script .js
-│   ├── Aula03-JavaScript/
-│   │   ├── ...
-│   │   ├── Calculadora de media + Nome.png
-│   │   ├── index.html
-│   │   ├── script.js
-│   │   └── style.css
-│   ├── Minha primeira pagina/
-│   │   ├── Script.JS
-│   │   ├── index.HTML
-│   │   └── style.CSS
-│   └── readme.md
-├── LICENSE
-├── Portfolio_TI_HTML_CSS_JS (1) (1).html
-└── README.md
-```
+## Pastas do repositório
 
-> Os itens chamados `...` aparecem literalmente na listagem atual do repositório; as pastas que os contêm também incluem os arquivos detalhados abaixo deles.
-
-## Descrição das pastas
-
-### `FameworkCSS`
-
-Atividade sobre frameworks CSS e integração entre HTML, Bootstrap e Vue.js.
-
-| Arquivo | Descrição |
+| Pasta | Conteúdo |
 |---|---|
-| `index.html` | Calculadora de média construída com Bootstrap e Vue 3. |
-| `readme.md` | Referência breve sobre Bootstrap. |
-| `Material_Estudante_Unidade_6_CEUB.md` | Material didático da Unidade 6. |
-| `Unidade_6_Calculadora_de_Media_Laboratorio.pdf` | Exercício em formato PDF. |
-| `Media.png` | Evidência visual da atividade. |
+| [FameworkCSS](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/FameworkCSS) | Material sobre frameworks CSS e calculadora de média com Bootstrap e Vue.js |
+| [JavaScript](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/JavaScript) | Materiais de JavaScript, exercícios no console e atividades |
+| [portifolio](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/portifolio) | Versões de portfólio em HTML, Bootstrap e Vue.js |
+| [projetosweb](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb) | Exercícios e laboratórios organizados por aulas |
 
-A calculadora recebe duas notas de 0 a 10, calcula a média aritmética e informa **Aprovado** a partir da média 7 ou **Em recuperação** abaixo desse valor.
+## Links por pasta
 
-### `JavaScript`
+### FameworkCSS
 
-Materiais da introdução à linguagem JavaScript. O material da Aula 1 aborda introdução, variáveis, tipos de dados e operadores; há também exercícios para praticar no console e uma pasta de atividades de desenvolvimento.
+- [Acessar pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/FameworkCSS)
+- [Calculadora de média](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/FameworkCSS/index.html)
+- [Material da Unidade 6](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/FameworkCSS/Material_Estudante_Unidade_6_CEUB.md)
+- [Laboratório em PDF](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/FameworkCSS/Unidade_6_Calculadora_de_Media_Laboratorio.pdf)
+- [Evidência da atividade](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/FameworkCSS/Media.png)
+- [README da pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/FameworkCSS/readme.md)
 
-### `projetosweb`
+### JavaScript
 
-Conjunto de exercícios práticos organizados por aulas:
+- [Acessar pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/JavaScript)
+- [Atividades de desenvolvimento](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/JavaScript/Atividades_desenvolvimento)
+- [Lista de exercícios em PDF](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/JavaScript/Lista_Exercicios_Console_JavaScript_Aula01_CEUB.pdf)
+- [Material em Markdown](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/JavaScript/Material_Estudante_JavaScript_Aula01_CEUB%20(1).md)
+- [Material em PDF](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/JavaScript/Material_Estudante_JavaScript_Aula01_CEUB.pdf)
 
-- **Aula 01:** exemplo básico de script, calculadora de operações e calculadora de média.
-- **Aula 02:** verificador de idade e atividade de cálculo de média.
-- **Aula 03:** calculadora de média que também recebe o nome do usuário.
-- **Minha primeira página:** estrutura inicial HTML com arquivos CSS e JavaScript associados.
-- Os laboratórios incluem páginas HTML, scripts JavaScript, folhas CSS e imagens de evidência.
+### portifolio
 
-### `portifolio`
-Exercícios das aulas
+- [Acessar pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/portifolio)
+- [Portfólio com Bootstrap e Vue](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/Portfolio_TI_Bootstrap_Vue.html)
+- [Portfólio com HTML, CSS e JavaScript](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/Portfolio_TI_HTML_CSS_JS%20(1).html)
+- [Material sobre bibliotecas JavaScript](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/Unidade_7_JavaScript_CEUB_PrincipaisBibliotecas.pdf)
+- [Material didático do portfólio](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/Unidade_7_Material_Estudante_Portfolio_TI_CEUB.pdf)
+- [README da pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/readme.md)
 
- Aula 01
-Contém atividades com:
+### projetosweb
 
-- Introdução ao JavaScript.
-- Cadastro e exibição de dados.
-- Calculadora com operações básicas.
-- Soma, subtração, multiplicação e divisão.
-- Validação de divisão por zero.
-- Captura de elementos por ID.
+- [Acessar pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb)
+- [README da pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/readme.md)
 
- Aula 02
+#### Aula 01 — JavaScript
 
-Contém exercícios de:
+- [Acessar pasta da aula](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula01-JavaScript)
+- [Laboratório 01](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula01-JavaScript/Lab01-Aula01)
+- [Laboratório 02 — calculadora](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula01-JavaScript/Lab02-Aula01)
+- [Laboratório 03 — calculadora de média](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula01-JavaScript/Lab03-Aula01)
+- [Exemplo de script](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula01-JavaScript/Script)
 
-- Verificação de idade.
-- Condicionais.
-- Cálculo de média.
-- Integração entre HTML e JavaScript.
-  
-  Aula 03
-  
-- Contém uma calculadora completa de média com nome do estudante, três notas, validação e classificação acadêmica.
+#### Aula 02 — JavaScript
 
-### Arquivo de portfólio na raiz
+- [Acessar pasta da aula](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula02-JavaScript)
+- [Laboratório 01 — verificação de idade](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula02-JavaScript/Lab01-aula02)
+- [Laboratório 02 — calculadora de média](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula02-JavaScript/Lab02-aula02)
 
-`Portfolio_TI_HTML_CSS_JS (1) (1).html` é uma página personalizada para **Hiago Figueiredo**. Utiliza HTML semântico, CSS Grid, media queries e JavaScript puro para busca e filtragem de projetos. A busca ignora diferenças entre maiúsculas e minúsculas e acentos.
+#### Aula 03 — JavaScript
 
-## Tecnologias utilizadas
+- [Acessar pasta da aula](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Aula03-JavaScript)
+- [Página da calculadora](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Aula03-JavaScript/index.html)
+
+#### Minha primeira página
+
+- [Acessar pasta](https://github.com/hiagof0707/Desenvolvimento_Interface-/tree/main/projetosweb/Minha%20primeira%20pagina)
+- [Página HTML](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Minha%20primeira%20pagina/index.HTML)
+- [Folha de estilos](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Minha%20primeira%20pagina/style.CSS)
+- [Script JavaScript](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Minha%20primeira%20pagina/Script.JS)
+
+## Principais projetos em HTML
+
+- [Página inicial](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/index.html)
+- [Calculadora de média — FameworkCSS](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/FameworkCSS/index.html)
+- [Portfólio com Bootstrap e Vue](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/Portfolio_TI_Bootstrap_Vue.html)
+- [Portfólio com HTML, CSS e JavaScript](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/portifolio/Portfolio_TI_HTML_CSS_JS%20(1).html)
+- [Calculadora JavaScript — Aula 01](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Aula01-JavaScript/Lab02-Aula01/index%20.html)
+- [Calculadora de média — Aula 01](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Aula01-JavaScript/Lab03-Aula01/index%20.html)
+- [Verificação de idade — Aula 02](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Aula02-JavaScript/Lab01-aula02/index.html)
+- [Calculadora de média — Aula 02](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Aula02-JavaScript/Lab02-aula02/index%20.html)
+- [Calculadora de média com nome — Aula 03](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Aula03-JavaScript/index.html)
+- [Minha primeira página](https://github.com/hiagof0707/Desenvolvimento_Interface-/blob/main/projetosweb/Minha%20primeira%20pagina/index.HTML)
+
+## Tecnologias
 
 - HTML5
 - CSS3
 - JavaScript
 - Bootstrap 5.3
 - Vue 3
-- CSS Grid e Media Queries
 - Git e GitHub
 
 ## Como executar
 
-Não é necessário instalar dependências para a maioria dos projetos.
-
-1. Clone o repositório:
+Clone o repositório:
 
 ```bash
 git clone https://github.com/hiagof0707/Desenvolvimento_Interface-.git
 ```
 
-2. Entre na pasta do projeto:
+Entre na pasta:
 
 ```bash
 cd Desenvolvimento_Interface-
 ```
 
-3. Abra no navegador um dos arquivos `index.html` (ou `index.HTML`) presentes nas pastas dos projetos. Também é possível abrir a página de portfólio da raiz ou os arquivos HTML dentro de `portifolio/`.
+Abra um dos arquivos `.html` diretamente no navegador ou utilize a extensão **Live Server** no VS Code.
 
-Como alternativa, utilize a extensão **Live Server** no Visual Studio Code para servir os arquivos localmente.
+> Os projetos que usam Bootstrap ou Vue podem carregar bibliotecas por CDN, exigindo conexão com a internet.
 
-> Os projetos que usam Bootstrap ou Vue carregam bibliotecas por CDN. É necessária uma conexão com a internet para carregar esses recursos externos.
+## Licença
 
-## Objetivos de aprendizagem
-
-- Estruturar páginas com HTML semântico.
-- Aplicar estilos responsivos com CSS e Bootstrap.
-- Capturar e validar dados informados pelo usuário.
-- Manipular elementos da página com JavaScript.
-- Usar variáveis, operadores e estruturas condicionais.
-- Realizar cálculos e apresentar resultados dinamicamente.
-- Trabalhar com eventos e atualizar interfaces.
-- Organizar projetos em pastas e documentar atividades no GitHub.
-- Comparar JavaScript puro, Bootstrap e Vue.js.
-
-## Observações
-
-Alguns nomes de arquivos contêm espaços, acentuação ou letras maiúsculas. Mantenha os nomes originais ao abrir ou referenciar os arquivos para evitar caminhos quebrados. O repositório inclui versões demonstrativas e arquivos que representam etapas ou alternativas das atividades.
-
-## Autor
-
-**Hiago Figueiredo** — [@hiagof0707](https://github.com/hiagof0707)
-
-Repositório: [Desenvolvimento_Interface-](https://github.com/hiagof0707/Desenvolvimento_Interface-)
+Este repositório está distribuído sob a licença [Creative Commons Zero v1.0 Universal](LICENSE).
